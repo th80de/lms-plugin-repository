@@ -19,6 +19,8 @@ Danach das gewünschte Plugin aktivieren und LMS bei Aufforderung neu starten.
 
 - [Lokales Interpreten-Radio](https://github.com/th80de/lms-local-artist-radio): erstellt ein fortlaufendes Radio aus lokalen Titeln ähnlicher Künstler. Benötigt LMS 9.x, LastMix 2.4.2 oder neuer und Don't Stop The Music.
 
+- [Deezer-Neuerscheinungen](https://github.com/th80de/lms-deezer-new-releases): zeigt aktuelle Deezer-Veröffentlichungen lokaler Albuminterpreten. Benötigt LMS 9.0 oder neuer und Deezer local.
+
 ## Pflege
 
 Für ein neues Plugin einen eigenen `plugin`-Eintrag in `repo.xml` ergänzen.
