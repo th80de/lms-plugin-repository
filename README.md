@@ -17,6 +17,8 @@ Danach das gewünschte Plugin aktivieren und LMS bei Aufforderung neu starten.
 
 - [Deezer-Suche für ähnliche Künstler](https://github.com/th80de/lms-related-artist-deezer-search): ergänzt die globale Suche um Deezer. Benötigt LMS 8.3 oder neuer und das angemeldete Deezer-Plugin.
 
+- [Lokales Interpreten-Radio](https://github.com/th80de/lms-local-artist-radio): erstellt ein fortlaufendes Radio aus lokalen Titeln ähnlicher Künstler. Benötigt LMS 9.x, LastMix 2.4.2 oder neuer und Don't Stop The Music.
+
 ## Pflege
 
 Für ein neues Plugin einen eigenen `plugin`-Eintrag in `repo.xml` ergänzen.
