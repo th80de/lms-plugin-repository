@@ -23,6 +23,17 @@
       <url>https://github.com/th80de/lms-local-artist-radio/releases/download/v0.2.1/LocalArtistRadio-0.2.1.zip</url>
       <sha>05918329bb957bd3b97272d1068e4defa5929290</sha>
     </plugin>
+    <plugin name="DeezerNewReleases" version="0.1.0" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Deezer New Releases</title>
+      <title lang="DE">Deezer-Neuerscheinungen</title>
+      <desc lang="EN">Shows recent Deezer releases by local album artists.</desc>
+      <desc lang="DE">Zeigt aktuelle Deezer-Veröffentlichungen lokaler Albuminterpreten.</desc>
+      <creator>Thomas Hoppe</creator>
+      <category>musicservices</category>
+      <link>https://github.com/th80de/lms-deezer-new-releases</link>
+      <url>https://github.com/th80de/lms-deezer-new-releases/releases/download/0.1.0/DeezerNewReleases-0.1.0.zip</url>
+      <sha>5a2465b241ff1a6d8035345f3e8677172a39e9d9</sha>
+    </plugin>
   </plugins>
   <details>
     <title lang="EN">Thomas Hoppe LMS Plugins</title>
