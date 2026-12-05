@@ -10,6 +10,19 @@
       <url>https://github.com/th80de/lms-related-artist-deezer-search/releases/download/0.2.1/RelatedArtistDeezerSearch-0.2.1.zip</url>
       <sha>0262d8bb5e20840029ccb2b7410b4888f1a15933</sha>
     </plugin>
+    <plugin name="LocalArtistRadio" version="0.2.1" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Local Artist Radio</title>
+      <title lang="DE">Lokales Interpreten-Radio</title>
+      <desc lang="EN">Creates a continuous artist radio using Last.fm similarity data and local music files only.</desc>
+      <desc lang="DE">Erstellt ein kontinuierliches Interpreten-Radio mit Last.fm-Ähnlichkeitsdaten und ausschließlich lokalen Musikdateien.</desc>
+      <changes lang="EN">See the GitHub release notes for changes.</changes>
+      <changes lang="DE">Änderungen stehen in den GitHub Release Notes.</changes>
+      <creator>Thomas Hoppe</creator>
+      <category>playlists</category>
+      <link>https://github.com/th80de/lms-local-artist-radio</link>
+      <url>https://github.com/th80de/lms-local-artist-radio/releases/download/v0.2.1/LocalArtistRadio-0.2.1.zip</url>
+      <sha>05918329bb957bd3b97272d1068e4defa5929290</sha>
+    </plugin>
   </plugins>
   <details>
     <title lang="EN">Thomas Hoppe LMS Plugins</title>
